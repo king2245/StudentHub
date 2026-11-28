@@ -1,0 +1,63 @@
+/* Notification styles */
+
+.notification-container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.notification-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border-left: 4px solid #5269c8;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.notification-success {
+    border-left-color: #45b987;
+    background: #e8f7f0;
+}
+
+.notification-warning {
+    border-left-color: #e8a23d;
+    background: #fff8e6;
+}
+
+.notification-error {
+    border-left-color: #dc5656;
+    background: #fff0f0;
+}
+
+.notification-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #17233d;
+}
+
+.notification-text {
+    font-size: 14px;
+    color: #68758d;
+}
+
+.notification-time {
+    margin-left: auto;
+    font-size: 12px;
+    color: #98a2b4;
+}
+
+.notification-close {
+    border: none;
+    background: transparent;
+    font-size: 20px;
+    cursor: pointer;
+    color: #68758d;
+}
+
+.notification-close:hover {
+    color: #dc5656;
+}

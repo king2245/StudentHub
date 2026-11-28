@@ -1,0 +1,2860 @@
+<%# Standalone demo fixture. No routes, database, or external dependencies. %>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StudentHub — Demo Academic Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f7f9fc; color: #17233d; font: 16px/1.6 system-ui, sans-serif; }
+    header, footer { padding: 24px 5%; background: white; border-bottom: 1px solid #e7ebf2; }
+    main { width: min(1120px, 92%); margin: auto; }
+    .hero { padding: 55px 0; }
+    h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.15; }
+    h2 { margin-top: 0; }
+    .eyebrow { color: #5269c8; font-size: 12px; font-weight: 700; letter-spacing: 2px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+    .card, .panel { background: white; border: 1px solid #e7ebf2; border-radius: 16px; padding: 24px; margin-bottom: 20px; }
+    .value { font-size: 32px; font-weight: 700; color: #5269c8; }
+    .muted { color: #68758d; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    th, td { padding: 12px; border-bottom: 1px solid #e7ebf2; }
+    th { color: #68758d; font-size: 12px; text-transform: uppercase; }
+    .status { background: #e8f7f0; color: #236b4d; border-radius: 20px; padding: 4px 10px; white-space: nowrap; }
+    .nav { display: flex; flex-wrap: wrap; gap: 12px; }
+    a { color: #5269c8; }
+    footer { margin-top: 40px; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>StudentHub / Demo Workspace</strong>
+    <p class="muted">Synthetic example data only. No live academic records.</p>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">DEMONSTRATION WORKSPACE</p>
+      <h1>Academic life, in one place.</h1>
+      <p class="muted">Explore fictional records, courses and reports in a standalone sample portal.</p>
+      <nav class="nav" aria-label="Demo sections">
+        <a href="#section-1">Student directory</a>
+        <a href="#section-2">Course catalogue</a>
+        <a href="#section-3">Academic results</a>
+        <a href="#section-4">Attendance records</a>
+        <a href="#section-5">Library activity</a>
+        <a href="#section-6">Campus events</a>
+        <a href="#section-7">Study resources</a>
+        <a href="#section-8">Student support</a>
+        <a href="#section-9">Research projects</a>
+        <a href="#section-10">Career opportunities</a>
+        <a href="#section-11">Academic calendar</a>
+        <a href="#section-12">System reports</a>
+      </nav>
+    </section>
+    <section class="grid" aria-label="Sample metrics">
+      <article class="card">
+        <div class="value">240</div>
+        <div class="muted">Students</div>
+      </article>
+      <article class="card">
+        <div class="value">48</div>
+        <div class="muted">Courses</div>
+      </article>
+      <article class="card">
+        <div class="value">12</div>
+        <div class="muted">Departments</div>
+      </article>
+      <article class="card">
+        <div class="value">96</div>
+        <div class="muted">Reports</div>
+      </article>
+      <article class="card">
+        <div class="value">18</div>
+        <div class="muted">Events</div>
+      </article>
+      <article class="card">
+        <div class="value">320</div>
+        <div class="muted">Resources</div>
+      </article>
+    </section>
+    <!-- Demo module 1: Student directory -->
+    <section class="panel" id="section-1">
+      <p class="eyebrow">MODULE 01</p>
+      <h2>Student directory</h2>
+      <p class="muted">Illustrative student directory for layout and development practice.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Student ID</th>
+              <th scope="col">Name</th>
+              <th scope="col">Programme</th>
+              <th scope="col">Semester</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>DEMO-01-001</td>
+              <td>Alex Morgan</td>
+              <td>Computer Science</td>
+              <td>Semester 2</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-002</td>
+              <td>Jamie Taylor</td>
+              <td>Software Engineering</td>
+              <td>Semester 3</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-003</td>
+              <td>Sam Parker</td>
+              <td>Data Analytics</td>
+              <td>Semester 4</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-004</td>
+              <td>Jordan Reed</td>
+              <td>Cloud Computing</td>
+              <td>Semester 5</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-005</td>
+              <td>Casey Miller</td>
+              <td>Mathematics</td>
+              <td>Semester 6</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-006</td>
+              <td>Robin Clark</td>
+              <td>Information Systems</td>
+              <td>Semester 7</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-007</td>
+              <td>Charlie Brooks</td>
+              <td>Cybersecurity</td>
+              <td>Semester 1</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-008</td>
+              <td>Riley Hayes</td>
+              <td>Database Systems</td>
+              <td>Semester 2</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-009</td>
+              <td>Drew Scott</td>
+              <td>Web Development</td>
+              <td>Semester 3</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-010</td>
+              <td>Avery Wilson</td>
+              <td>Artificial Intelligence</td>
+              <td>Semester 4</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-011</td>
+              <td>Alex Morgan</td>
+              <td>Computer Science</td>
+              <td>Semester 5</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-012</td>
+              <td>Jamie Taylor</td>
+              <td>Software Engineering</td>
+              <td>Semester 6</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-013</td>
+              <td>Sam Parker</td>
+              <td>Data Analytics</td>
+              <td>Semester 7</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-014</td>
+              <td>Jordan Reed</td>
+              <td>Cloud Computing</td>
+              <td>Semester 1</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-015</td>
+              <td>Casey Miller</td>
+              <td>Mathematics</td>
+              <td>Semester 2</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-016</td>
+              <td>Robin Clark</td>
+              <td>Information Systems</td>
+              <td>Semester 3</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-017</td>
+              <td>Charlie Brooks</td>
+              <td>Cybersecurity</td>
+              <td>Semester 4</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-018</td>
+              <td>Riley Hayes</td>
+              <td>Database Systems</td>
+              <td>Semester 5</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-019</td>
+              <td>Drew Scott</td>
+              <td>Web Development</td>
+              <td>Semester 6</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-020</td>
+              <td>Avery Wilson</td>
+              <td>Artificial Intelligence</td>
+              <td>Semester 7</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-021</td>
+              <td>Alex Morgan</td>
+              <td>Computer Science</td>
+              <td>Semester 1</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-022</td>
+              <td>Jamie Taylor</td>
+              <td>Software Engineering</td>
+              <td>Semester 2</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-023</td>
+              <td>Sam Parker</td>
+              <td>Data Analytics</td>
+              <td>Semester 3</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-024</td>
+              <td>Jordan Reed</td>
+              <td>Cloud Computing</td>
+              <td>Semester 4</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-025</td>
+              <td>Casey Miller</td>
+              <td>Mathematics</td>
+              <td>Semester 5</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-026</td>
+              <td>Robin Clark</td>
+              <td>Information Systems</td>
+              <td>Semester 6</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-027</td>
+              <td>Charlie Brooks</td>
+              <td>Cybersecurity</td>
+              <td>Semester 7</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-028</td>
+              <td>Riley Hayes</td>
+              <td>Database Systems</td>
+              <td>Semester 1</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-029</td>
+              <td>Drew Scott</td>
+              <td>Web Development</td>
+              <td>Semester 2</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-01-030</td>
+              <td>Avery Wilson</td>
+              <td>Artificial Intelligence</td>
+              <td>Semester 3</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <!-- Demo module 2: Course catalogue -->
+    <section class="panel" id="section-2">
+      <p class="eyebrow">MODULE 02</p>
+      <h2>Course catalogue</h2>
+      <p class="muted">Illustrative course catalogue for layout and development practice.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Code</th>
+              <th scope="col">Course</th>
+              <th scope="col">Department</th>
+              <th scope="col">Credits</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>DEMO-02-001</td>
+              <td>Computer Science 1</td>
+              <td>Technology</td>
+              <td>4</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-002</td>
+              <td>Software Engineering 2</td>
+              <td>Technology</td>
+              <td>5</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-003</td>
+              <td>Data Analytics 3</td>
+              <td>Technology</td>
+              <td>6</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-004</td>
+              <td>Cloud Computing 4</td>
+              <td>Technology</td>
+              <td>3</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-005</td>
+              <td>Mathematics 5</td>
+              <td>Technology</td>
+              <td>4</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-006</td>
+              <td>Information Systems 6</td>
+              <td>Technology</td>
+              <td>5</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-007</td>
+              <td>Cybersecurity 7</td>
+              <td>Technology</td>
+              <td>6</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-008</td>
+              <td>Database Systems 8</td>
+              <td>Technology</td>
+              <td>3</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-009</td>
+              <td>Web Development 9</td>
+              <td>Technology</td>
+              <td>4</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-010</td>
+              <td>Artificial Intelligence 10</td>
+              <td>Technology</td>
+              <td>5</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-011</td>
+              <td>Computer Science 11</td>
+              <td>Technology</td>
+              <td>6</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-012</td>
+              <td>Software Engineering 12</td>
+              <td>Technology</td>
+              <td>3</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-013</td>
+              <td>Data Analytics 13</td>
+              <td>Technology</td>
+              <td>4</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-014</td>
+              <td>Cloud Computing 14</td>
+              <td>Technology</td>
+              <td>5</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-015</td>
+              <td>Mathematics 15</td>
+              <td>Technology</td>
+              <td>6</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-016</td>
+              <td>Information Systems 16</td>
+              <td>Technology</td>
+              <td>3</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-017</td>
+              <td>Cybersecurity 17</td>
+              <td>Technology</td>
+              <td>4</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-018</td>
+              <td>Database Systems 18</td>
+              <td>Technology</td>
+              <td>5</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-019</td>
+              <td>Web Development 19</td>
+              <td>Technology</td>
+              <td>6</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-020</td>
+              <td>Artificial Intelligence 20</td>
+              <td>Technology</td>
+              <td>3</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-021</td>
+              <td>Computer Science 21</td>
+              <td>Technology</td>
+              <td>4</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-022</td>
+              <td>Software Engineering 22</td>
+              <td>Technology</td>
+              <td>5</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-023</td>
+              <td>Data Analytics 23</td>
+              <td>Technology</td>
+              <td>6</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-024</td>
+              <td>Cloud Computing 24</td>
+              <td>Technology</td>
+              <td>3</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-025</td>
+              <td>Mathematics 25</td>
+              <td>Technology</td>
+              <td>4</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-026</td>
+              <td>Information Systems 26</td>
+              <td>Technology</td>
+              <td>5</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-027</td>
+              <td>Cybersecurity 27</td>
+              <td>Technology</td>
+              <td>6</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-028</td>
+              <td>Database Systems 28</td>
+              <td>Technology</td>
+              <td>3</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-029</td>
+              <td>Web Development 29</td>
+              <td>Technology</td>
+              <td>4</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-02-030</td>
+              <td>Artificial Intelligence 30</td>
+              <td>Technology</td>
+              <td>5</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <!-- Demo module 3: Academic results -->
+    <section class="panel" id="section-3">
+      <p class="eyebrow">MODULE 03</p>
+      <h2>Academic results</h2>
+      <p class="muted">Illustrative academic results for layout and development practice.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Record</th>
+              <th scope="col">Subject</th>
+              <th scope="col">Assessment</th>
+              <th scope="col">Grade</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>DEMO-03-001</td>
+              <td>Computer Science</td>
+              <td>Assessment 1</td>
+              <td>3</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-002</td>
+              <td>Software Engineering</td>
+              <td>Assessment 2</td>
+              <td>4</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-003</td>
+              <td>Data Analytics</td>
+              <td>Assessment 3</td>
+              <td>5</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-004</td>
+              <td>Cloud Computing</td>
+              <td>Assessment 4</td>
+              <td>2</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-005</td>
+              <td>Mathematics</td>
+              <td>Assessment 5</td>
+              <td>3</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-006</td>
+              <td>Information Systems</td>
+              <td>Assessment 6</td>
+              <td>4</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-007</td>
+              <td>Cybersecurity</td>
+              <td>Assessment 7</td>
+              <td>5</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-008</td>
+              <td>Database Systems</td>
+              <td>Assessment 8</td>
+              <td>2</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-009</td>
+              <td>Web Development</td>
+              <td>Assessment 9</td>
+              <td>3</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-010</td>
+              <td>Artificial Intelligence</td>
+              <td>Assessment 10</td>
+              <td>4</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-011</td>
+              <td>Computer Science</td>
+              <td>Assessment 11</td>
+              <td>5</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-012</td>
+              <td>Software Engineering</td>
+              <td>Assessment 12</td>
+              <td>2</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-013</td>
+              <td>Data Analytics</td>
+              <td>Assessment 13</td>
+              <td>3</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-014</td>
+              <td>Cloud Computing</td>
+              <td>Assessment 14</td>
+              <td>4</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-015</td>
+              <td>Mathematics</td>
+              <td>Assessment 15</td>
+              <td>5</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-016</td>
+              <td>Information Systems</td>
+              <td>Assessment 16</td>
+              <td>2</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-017</td>
+              <td>Cybersecurity</td>
+              <td>Assessment 17</td>
+              <td>3</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-018</td>
+              <td>Database Systems</td>
+              <td>Assessment 18</td>
+              <td>4</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-019</td>
+              <td>Web Development</td>
+              <td>Assessment 19</td>
+              <td>5</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-020</td>
+              <td>Artificial Intelligence</td>
+              <td>Assessment 20</td>
+              <td>2</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-021</td>
+              <td>Computer Science</td>
+              <td>Assessment 21</td>
+              <td>3</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-022</td>
+              <td>Software Engineering</td>
+              <td>Assessment 22</td>
+              <td>4</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-023</td>
+              <td>Data Analytics</td>
+              <td>Assessment 23</td>
+              <td>5</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-024</td>
+              <td>Cloud Computing</td>
+              <td>Assessment 24</td>
+              <td>2</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-025</td>
+              <td>Mathematics</td>
+              <td>Assessment 25</td>
+              <td>3</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-026</td>
+              <td>Information Systems</td>
+              <td>Assessment 26</td>
+              <td>4</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-027</td>
+              <td>Cybersecurity</td>
+              <td>Assessment 27</td>
+              <td>5</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-028</td>
+              <td>Database Systems</td>
+              <td>Assessment 28</td>
+              <td>2</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-029</td>
+              <td>Web Development</td>
+              <td>Assessment 29</td>
+              <td>3</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-03-030</td>
+              <td>Artificial Intelligence</td>
+              <td>Assessment 30</td>
+              <td>4</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <!-- Demo module 4: Attendance records -->
+    <section class="panel" id="section-4">
+      <p class="eyebrow">MODULE 04</p>
+      <h2>Attendance records</h2>
+      <p class="muted">Illustrative attendance records for layout and development practice.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Record</th>
+              <th scope="col">Class</th>
+              <th scope="col">Date</th>
+              <th scope="col">Attendance</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>DEMO-04-001</td>
+              <td>Computer Science</td>
+              <td>2026-11-01</td>
+              <td>81%</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-002</td>
+              <td>Software Engineering</td>
+              <td>2026-11-02</td>
+              <td>82%</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-003</td>
+              <td>Data Analytics</td>
+              <td>2026-11-03</td>
+              <td>83%</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-004</td>
+              <td>Cloud Computing</td>
+              <td>2026-11-04</td>
+              <td>84%</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-005</td>
+              <td>Mathematics</td>
+              <td>2026-11-05</td>
+              <td>85%</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-006</td>
+              <td>Information Systems</td>
+              <td>2026-11-06</td>
+              <td>86%</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-007</td>
+              <td>Cybersecurity</td>
+              <td>2026-11-07</td>
+              <td>87%</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-008</td>
+              <td>Database Systems</td>
+              <td>2026-11-08</td>
+              <td>88%</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-009</td>
+              <td>Web Development</td>
+              <td>2026-11-09</td>
+              <td>89%</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-010</td>
+              <td>Artificial Intelligence</td>
+              <td>2026-11-10</td>
+              <td>90%</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-011</td>
+              <td>Computer Science</td>
+              <td>2026-11-11</td>
+              <td>91%</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-012</td>
+              <td>Software Engineering</td>
+              <td>2026-11-12</td>
+              <td>92%</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-013</td>
+              <td>Data Analytics</td>
+              <td>2026-11-13</td>
+              <td>93%</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-014</td>
+              <td>Cloud Computing</td>
+              <td>2026-11-14</td>
+              <td>94%</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-015</td>
+              <td>Mathematics</td>
+              <td>2026-11-15</td>
+              <td>95%</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-016</td>
+              <td>Information Systems</td>
+              <td>2026-11-16</td>
+              <td>96%</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-017</td>
+              <td>Cybersecurity</td>
+              <td>2026-11-17</td>
+              <td>97%</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-018</td>
+              <td>Database Systems</td>
+              <td>2026-11-18</td>
+              <td>98%</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-019</td>
+              <td>Web Development</td>
+              <td>2026-11-19</td>
+              <td>99%</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-020</td>
+              <td>Artificial Intelligence</td>
+              <td>2026-11-20</td>
+              <td>100%</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-021</td>
+              <td>Computer Science</td>
+              <td>2026-11-21</td>
+              <td>80%</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-022</td>
+              <td>Software Engineering</td>
+              <td>2026-11-22</td>
+              <td>81%</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-023</td>
+              <td>Data Analytics</td>
+              <td>2026-11-23</td>
+              <td>82%</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-024</td>
+              <td>Cloud Computing</td>
+              <td>2026-11-24</td>
+              <td>83%</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-025</td>
+              <td>Mathematics</td>
+              <td>2026-11-25</td>
+              <td>84%</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-026</td>
+              <td>Information Systems</td>
+              <td>2026-11-26</td>
+              <td>85%</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-027</td>
+              <td>Cybersecurity</td>
+              <td>2026-11-27</td>
+              <td>86%</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-028</td>
+              <td>Database Systems</td>
+              <td>2026-11-28</td>
+              <td>87%</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-029</td>
+              <td>Web Development</td>
+              <td>2026-11-01</td>
+              <td>88%</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-04-030</td>
+              <td>Artificial Intelligence</td>
+              <td>2026-11-02</td>
+              <td>89%</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <!-- Demo module 5: Library activity -->
+    <section class="panel" id="section-5">
+      <p class="eyebrow">MODULE 05</p>
+      <h2>Library activity</h2>
+      <p class="muted">Illustrative library activity for layout and development practice.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Reference</th>
+              <th scope="col">Book</th>
+              <th scope="col">Category</th>
+              <th scope="col">Loan period</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>DEMO-05-001</td>
+              <td>Computer Science Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-002</td>
+              <td>Software Engineering Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-003</td>
+              <td>Data Analytics Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-004</td>
+              <td>Cloud Computing Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-005</td>
+              <td>Mathematics Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-006</td>
+              <td>Information Systems Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-007</td>
+              <td>Cybersecurity Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-008</td>
+              <td>Database Systems Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-009</td>
+              <td>Web Development Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-010</td>
+              <td>Artificial Intelligence Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-011</td>
+              <td>Computer Science Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-012</td>
+              <td>Software Engineering Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-013</td>
+              <td>Data Analytics Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-014</td>
+              <td>Cloud Computing Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-015</td>
+              <td>Mathematics Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-016</td>
+              <td>Information Systems Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-017</td>
+              <td>Cybersecurity Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-018</td>
+              <td>Database Systems Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-019</td>
+              <td>Web Development Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-020</td>
+              <td>Artificial Intelligence Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-021</td>
+              <td>Computer Science Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-022</td>
+              <td>Software Engineering Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-023</td>
+              <td>Data Analytics Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-024</td>
+              <td>Cloud Computing Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-025</td>
+              <td>Mathematics Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-026</td>
+              <td>Information Systems Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-027</td>
+              <td>Cybersecurity Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-028</td>
+              <td>Database Systems Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-029</td>
+              <td>Web Development Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-05-030</td>
+              <td>Artificial Intelligence Handbook</td>
+              <td>Academic</td>
+              <td>14 days</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <!-- Demo module 6: Campus events -->
+    <section class="panel" id="section-6">
+      <p class="eyebrow">MODULE 06</p>
+      <h2>Campus events</h2>
+      <p class="muted">Illustrative campus events for layout and development practice.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Event ID</th>
+              <th scope="col">Event</th>
+              <th scope="col">Location</th>
+              <th scope="col">Date</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>DEMO-06-001</td>
+              <td>Computer Science Workshop</td>
+              <td>Room 101</td>
+              <td>2026-12-01</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-002</td>
+              <td>Software Engineering Workshop</td>
+              <td>Room 102</td>
+              <td>2026-12-02</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-003</td>
+              <td>Data Analytics Workshop</td>
+              <td>Room 103</td>
+              <td>2026-12-03</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-004</td>
+              <td>Cloud Computing Workshop</td>
+              <td>Room 104</td>
+              <td>2026-12-04</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-005</td>
+              <td>Mathematics Workshop</td>
+              <td>Room 105</td>
+              <td>2026-12-05</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-006</td>
+              <td>Information Systems Workshop</td>
+              <td>Room 106</td>
+              <td>2026-12-06</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-007</td>
+              <td>Cybersecurity Workshop</td>
+              <td>Room 107</td>
+              <td>2026-12-07</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-008</td>
+              <td>Database Systems Workshop</td>
+              <td>Room 108</td>
+              <td>2026-12-08</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-009</td>
+              <td>Web Development Workshop</td>
+              <td>Room 109</td>
+              <td>2026-12-09</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-010</td>
+              <td>Artificial Intelligence Workshop</td>
+              <td>Room 110</td>
+              <td>2026-12-10</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-011</td>
+              <td>Computer Science Workshop</td>
+              <td>Room 111</td>
+              <td>2026-12-11</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-012</td>
+              <td>Software Engineering Workshop</td>
+              <td>Room 112</td>
+              <td>2026-12-12</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-013</td>
+              <td>Data Analytics Workshop</td>
+              <td>Room 113</td>
+              <td>2026-12-13</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-014</td>
+              <td>Cloud Computing Workshop</td>
+              <td>Room 114</td>
+              <td>2026-12-14</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-015</td>
+              <td>Mathematics Workshop</td>
+              <td>Room 115</td>
+              <td>2026-12-15</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-016</td>
+              <td>Information Systems Workshop</td>
+              <td>Room 116</td>
+              <td>2026-12-16</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-017</td>
+              <td>Cybersecurity Workshop</td>
+              <td>Room 117</td>
+              <td>2026-12-17</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-018</td>
+              <td>Database Systems Workshop</td>
+              <td>Room 118</td>
+              <td>2026-12-18</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-019</td>
+              <td>Web Development Workshop</td>
+              <td>Room 119</td>
+              <td>2026-12-19</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-020</td>
+              <td>Artificial Intelligence Workshop</td>
+              <td>Room 120</td>
+              <td>2026-12-20</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-021</td>
+              <td>Computer Science Workshop</td>
+              <td>Room 121</td>
+              <td>2026-12-21</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-022</td>
+              <td>Software Engineering Workshop</td>
+              <td>Room 122</td>
+              <td>2026-12-22</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-023</td>
+              <td>Data Analytics Workshop</td>
+              <td>Room 123</td>
+              <td>2026-12-23</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-024</td>
+              <td>Cloud Computing Workshop</td>
+              <td>Room 124</td>
+              <td>2026-12-24</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-025</td>
+              <td>Mathematics Workshop</td>
+              <td>Room 125</td>
+              <td>2026-12-25</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-026</td>
+              <td>Information Systems Workshop</td>
+              <td>Room 126</td>
+              <td>2026-12-26</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-027</td>
+              <td>Cybersecurity Workshop</td>
+              <td>Room 127</td>
+              <td>2026-12-27</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-028</td>
+              <td>Database Systems Workshop</td>
+              <td>Room 128</td>
+              <td>2026-12-28</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-029</td>
+              <td>Web Development Workshop</td>
+              <td>Room 129</td>
+              <td>2026-12-29</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-06-030</td>
+              <td>Artificial Intelligence Workshop</td>
+              <td>Room 130</td>
+              <td>2026-12-30</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <!-- Demo module 7: Study resources -->
+    <section class="panel" id="section-7">
+      <p class="eyebrow">MODULE 07</p>
+      <h2>Study resources</h2>
+      <p class="muted">Illustrative study resources for layout and development practice.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Resource ID</th>
+              <th scope="col">Title</th>
+              <th scope="col">Category</th>
+              <th scope="col">Format</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>DEMO-07-001</td>
+              <td>Computer Science Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-002</td>
+              <td>Software Engineering Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-003</td>
+              <td>Data Analytics Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-004</td>
+              <td>Cloud Computing Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-005</td>
+              <td>Mathematics Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-006</td>
+              <td>Information Systems Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-007</td>
+              <td>Cybersecurity Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-008</td>
+              <td>Database Systems Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-009</td>
+              <td>Web Development Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-010</td>
+              <td>Artificial Intelligence Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-011</td>
+              <td>Computer Science Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-012</td>
+              <td>Software Engineering Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-013</td>
+              <td>Data Analytics Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-014</td>
+              <td>Cloud Computing Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-015</td>
+              <td>Mathematics Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-016</td>
+              <td>Information Systems Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-017</td>
+              <td>Cybersecurity Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-018</td>
+              <td>Database Systems Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-019</td>
+              <td>Web Development Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-020</td>
+              <td>Artificial Intelligence Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-021</td>
+              <td>Computer Science Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-022</td>
+              <td>Software Engineering Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-023</td>
+              <td>Data Analytics Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-024</td>
+              <td>Cloud Computing Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-025</td>
+              <td>Mathematics Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-026</td>
+              <td>Information Systems Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-027</td>
+              <td>Cybersecurity Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-028</td>
+              <td>Database Systems Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-029</td>
+              <td>Web Development Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-07-030</td>
+              <td>Artificial Intelligence Guide</td>
+              <td>Learning</td>
+              <td>PDF</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <!-- Demo module 8: Student support -->
+    <section class="panel" id="section-8">
+      <p class="eyebrow">MODULE 08</p>
+      <h2>Student support</h2>
+      <p class="muted">Illustrative student support for layout and development practice.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Ticket</th>
+              <th scope="col">Topic</th>
+              <th scope="col">Team</th>
+              <th scope="col">Priority</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>DEMO-08-001</td>
+              <td>Computer Science enquiry</td>
+              <td>Student Services</td>
+              <td>Normal</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-002</td>
+              <td>Software Engineering enquiry</td>
+              <td>Student Services</td>
+              <td>High</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-003</td>
+              <td>Data Analytics enquiry</td>
+              <td>Student Services</td>
+              <td>Low</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-004</td>
+              <td>Cloud Computing enquiry</td>
+              <td>Student Services</td>
+              <td>Normal</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-005</td>
+              <td>Mathematics enquiry</td>
+              <td>Student Services</td>
+              <td>High</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-006</td>
+              <td>Information Systems enquiry</td>
+              <td>Student Services</td>
+              <td>Low</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-007</td>
+              <td>Cybersecurity enquiry</td>
+              <td>Student Services</td>
+              <td>Normal</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-008</td>
+              <td>Database Systems enquiry</td>
+              <td>Student Services</td>
+              <td>High</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-009</td>
+              <td>Web Development enquiry</td>
+              <td>Student Services</td>
+              <td>Low</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-010</td>
+              <td>Artificial Intelligence enquiry</td>
+              <td>Student Services</td>
+              <td>Normal</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-011</td>
+              <td>Computer Science enquiry</td>
+              <td>Student Services</td>
+              <td>High</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-012</td>
+              <td>Software Engineering enquiry</td>
+              <td>Student Services</td>
+              <td>Low</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-013</td>
+              <td>Data Analytics enquiry</td>
+              <td>Student Services</td>
+              <td>Normal</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-014</td>
+              <td>Cloud Computing enquiry</td>
+              <td>Student Services</td>
+              <td>High</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-015</td>
+              <td>Mathematics enquiry</td>
+              <td>Student Services</td>
+              <td>Low</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-016</td>
+              <td>Information Systems enquiry</td>
+              <td>Student Services</td>
+              <td>Normal</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-017</td>
+              <td>Cybersecurity enquiry</td>
+              <td>Student Services</td>
+              <td>High</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-018</td>
+              <td>Database Systems enquiry</td>
+              <td>Student Services</td>
+              <td>Low</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-019</td>
+              <td>Web Development enquiry</td>
+              <td>Student Services</td>
+              <td>Normal</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-020</td>
+              <td>Artificial Intelligence enquiry</td>
+              <td>Student Services</td>
+              <td>High</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-021</td>
+              <td>Computer Science enquiry</td>
+              <td>Student Services</td>
+              <td>Low</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-022</td>
+              <td>Software Engineering enquiry</td>
+              <td>Student Services</td>
+              <td>Normal</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-023</td>
+              <td>Data Analytics enquiry</td>
+              <td>Student Services</td>
+              <td>High</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-024</td>
+              <td>Cloud Computing enquiry</td>
+              <td>Student Services</td>
+              <td>Low</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-025</td>
+              <td>Mathematics enquiry</td>
+              <td>Student Services</td>
+              <td>Normal</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-026</td>
+              <td>Information Systems enquiry</td>
+              <td>Student Services</td>
+              <td>High</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-027</td>
+              <td>Cybersecurity enquiry</td>
+              <td>Student Services</td>
+              <td>Low</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-028</td>
+              <td>Database Systems enquiry</td>
+              <td>Student Services</td>
+              <td>Normal</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-029</td>
+              <td>Web Development enquiry</td>
+              <td>Student Services</td>
+              <td>High</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-08-030</td>
+              <td>Artificial Intelligence enquiry</td>
+              <td>Student Services</td>
+              <td>Low</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <!-- Demo module 9: Research projects -->
+    <section class="panel" id="section-9">
+      <p class="eyebrow">MODULE 09</p>
+      <h2>Research projects</h2>
+      <p class="muted">Illustrative research projects for layout and development practice.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Project ID</th>
+              <th scope="col">Project</th>
+              <th scope="col">Department</th>
+              <th scope="col">Stage</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>DEMO-09-001</td>
+              <td>Computer Science Research 1</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-002</td>
+              <td>Software Engineering Research 2</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-003</td>
+              <td>Data Analytics Research 3</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-004</td>
+              <td>Cloud Computing Research 4</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-005</td>
+              <td>Mathematics Research 5</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-006</td>
+              <td>Information Systems Research 6</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-007</td>
+              <td>Cybersecurity Research 7</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-008</td>
+              <td>Database Systems Research 8</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-009</td>
+              <td>Web Development Research 9</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-010</td>
+              <td>Artificial Intelligence Research 10</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-011</td>
+              <td>Computer Science Research 11</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-012</td>
+              <td>Software Engineering Research 12</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-013</td>
+              <td>Data Analytics Research 13</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-014</td>
+              <td>Cloud Computing Research 14</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-015</td>
+              <td>Mathematics Research 15</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-016</td>
+              <td>Information Systems Research 16</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-017</td>
+              <td>Cybersecurity Research 17</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-018</td>
+              <td>Database Systems Research 18</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-019</td>
+              <td>Web Development Research 19</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-020</td>
+              <td>Artificial Intelligence Research 20</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-021</td>
+              <td>Computer Science Research 21</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-022</td>
+              <td>Software Engineering Research 22</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-023</td>
+              <td>Data Analytics Research 23</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-024</td>
+              <td>Cloud Computing Research 24</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-025</td>
+              <td>Mathematics Research 25</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-026</td>
+              <td>Information Systems Research 26</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-027</td>
+              <td>Cybersecurity Research 27</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-028</td>
+              <td>Database Systems Research 28</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-029</td>
+              <td>Web Development Research 29</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-09-030</td>
+              <td>Artificial Intelligence Research 30</td>
+              <td>Technology</td>
+              <td>Planning</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <!-- Demo module 10: Career opportunities -->
+    <section class="panel" id="section-10">
+      <p class="eyebrow">MODULE 10</p>
+      <h2>Career opportunities</h2>
+      <p class="muted">Illustrative career opportunities for layout and development practice.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Reference</th>
+              <th scope="col">Opportunity</th>
+              <th scope="col">Field</th>
+              <th scope="col">Duration</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>DEMO-10-001</td>
+              <td>Computer Science Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-002</td>
+              <td>Software Engineering Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-003</td>
+              <td>Data Analytics Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-004</td>
+              <td>Cloud Computing Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-005</td>
+              <td>Mathematics Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-006</td>
+              <td>Information Systems Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-007</td>
+              <td>Cybersecurity Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-008</td>
+              <td>Database Systems Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-009</td>
+              <td>Web Development Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-010</td>
+              <td>Artificial Intelligence Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-011</td>
+              <td>Computer Science Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-012</td>
+              <td>Software Engineering Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-013</td>
+              <td>Data Analytics Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-014</td>
+              <td>Cloud Computing Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-015</td>
+              <td>Mathematics Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-016</td>
+              <td>Information Systems Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-017</td>
+              <td>Cybersecurity Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-018</td>
+              <td>Database Systems Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-019</td>
+              <td>Web Development Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-020</td>
+              <td>Artificial Intelligence Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-021</td>
+              <td>Computer Science Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-022</td>
+              <td>Software Engineering Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-023</td>
+              <td>Data Analytics Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-024</td>
+              <td>Cloud Computing Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-025</td>
+              <td>Mathematics Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-026</td>
+              <td>Information Systems Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-027</td>
+              <td>Cybersecurity Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-028</td>
+              <td>Database Systems Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-029</td>
+              <td>Web Development Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-10-030</td>
+              <td>Artificial Intelligence Internship</td>
+              <td>Technology</td>
+              <td>12 weeks</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <!-- Demo module 11: Academic calendar -->
+    <section class="panel" id="section-11">
+      <p class="eyebrow">MODULE 11</p>
+      <h2>Academic calendar</h2>
+      <p class="muted">Illustrative academic calendar for layout and development practice.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Reference</th>
+              <th scope="col">Activity</th>
+              <th scope="col">Period</th>
+              <th scope="col">Location</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>DEMO-11-001</td>
+              <td>Computer Science session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-002</td>
+              <td>Software Engineering session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-003</td>
+              <td>Data Analytics session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-004</td>
+              <td>Cloud Computing session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-005</td>
+              <td>Mathematics session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-006</td>
+              <td>Information Systems session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-007</td>
+              <td>Cybersecurity session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-008</td>
+              <td>Database Systems session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-009</td>
+              <td>Web Development session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-010</td>
+              <td>Artificial Intelligence session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-011</td>
+              <td>Computer Science session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-012</td>
+              <td>Software Engineering session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-013</td>
+              <td>Data Analytics session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-014</td>
+              <td>Cloud Computing session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-015</td>
+              <td>Mathematics session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-016</td>
+              <td>Information Systems session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-017</td>
+              <td>Cybersecurity session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-018</td>
+              <td>Database Systems session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-019</td>
+              <td>Web Development session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-020</td>
+              <td>Artificial Intelligence session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-021</td>
+              <td>Computer Science session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-022</td>
+              <td>Software Engineering session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-023</td>
+              <td>Data Analytics session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-024</td>
+              <td>Cloud Computing session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-025</td>
+              <td>Mathematics session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-026</td>
+              <td>Information Systems session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-027</td>
+              <td>Cybersecurity session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-028</td>
+              <td>Database Systems session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-029</td>
+              <td>Web Development session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-11-030</td>
+              <td>Artificial Intelligence session</td>
+              <td>Winter term</td>
+              <td>Campus</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <!-- Demo module 12: System reports -->
+    <section class="panel" id="section-12">
+      <p class="eyebrow">MODULE 12</p>
+      <h2>System reports</h2>
+      <p class="muted">Illustrative system reports for layout and development practice.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Report ID</th>
+              <th scope="col">Report</th>
+              <th scope="col">Category</th>
+              <th scope="col">Period</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>DEMO-12-001</td>
+              <td>Computer Science Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-002</td>
+              <td>Software Engineering Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-003</td>
+              <td>Data Analytics Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-004</td>
+              <td>Cloud Computing Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-005</td>
+              <td>Mathematics Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-006</td>
+              <td>Information Systems Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-007</td>
+              <td>Cybersecurity Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-008</td>
+              <td>Database Systems Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-009</td>
+              <td>Web Development Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-010</td>
+              <td>Artificial Intelligence Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-011</td>
+              <td>Computer Science Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-012</td>
+              <td>Software Engineering Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-013</td>
+              <td>Data Analytics Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-014</td>
+              <td>Cloud Computing Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-015</td>
+              <td>Mathematics Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-016</td>
+              <td>Information Systems Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-017</td>
+              <td>Cybersecurity Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-018</td>
+              <td>Database Systems Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-019</td>
+              <td>Web Development Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-020</td>
+              <td>Artificial Intelligence Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-021</td>
+              <td>Computer Science Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-022</td>
+              <td>Software Engineering Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-023</td>
+              <td>Data Analytics Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-024</td>
+              <td>Cloud Computing Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-025</td>
+              <td>Mathematics Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-026</td>
+              <td>Information Systems Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-027</td>
+              <td>Cybersecurity Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-028</td>
+              <td>Database Systems Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Pending</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-029</td>
+              <td>Web Development Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Completed</span></td>
+            </tr>
+            <tr>
+              <td>DEMO-12-030</td>
+              <td>Artificial Intelligence Summary</td>
+              <td>Academic</td>
+              <td>November 2026</td>
+              <td><span class="status">Active</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>StudentHub — standalone demonstration template.</p>
+    <p class="muted">All information is fictional and intended for development practice.</p>
+  </footer>
+</body>
+</html>
