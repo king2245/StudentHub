@@ -1,0 +1,143 @@
+
+<%- include("../partials/header", { title }) %>
+
+<div class="page-heading">
+  <p class="eyebrow">ADMINISTRATION</p>
+  <h1>Students</h1>
+  <p>Manage student records.</p>
+</div>
+
+<section class="panel">
+  <h2>Students</h2>
+
+  <p><a href="#add-student">Add a new student</a></p>
+
+  <% if (errors.length) { %>
+    <div class="error-box">
+      <% errors.forEach(e => { %>
+        <p><%= e.msg %></p>
+      <% }) %>
+    </div>
+  <% } %>
+
+  <% if (!students.length) { %>
+    <p class="empty">No student records yet.</p>
+  <% } else { %>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Class</th>
+            <th>Boy</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <% students.forEach(s => { %>
+            <tr>
+              <td><%= s.id %></td>
+              <td><%= s.sname %></td>
+              <td><%= s.class %></td>
+              <td><%= s.boy %></td>
+
+              <td>
+                <div style="display:flex; gap:12px; align-items:center;">
+
+                  <details>
+                    <summary style="cursor:pointer; color:#2563eb; list-style:none;">
+                      Edit
+                    </summary>
+
+                    <form
+                      method="POST"
+                      action="/admin/students/<%= s._id %>/update"
+                      style="display:grid; gap:8px; min-width:180px; margin-top:10px;">
+
+                      <input
+                        name="sname"
+                        value="<%= s.sname %>"
+                        placeholder="Student name"
+                        required>
+
+                      <input
+                        name="class"
+                        value="<%= s.class %>"
+                        placeholder="Class"
+                        required>
+
+                      <input
+                        name="boy"
+                        type="number"
+                        value="<%= s.boy %>"
+                        placeholder="Boy"
+                        required>
+
+                      <button class="button secondary" type="submit">
+                        Save changes
+                      </button>
+                    </form>
+                  </details>
+
+                  <form
+                    method="POST"
+                    action="/admin/students/<%= s._id %>/delete"
+                    onsubmit="return confirm('Delete this student?')">
+
+                    <button
+                      type="submit"
+                      class="text-danger"
+                      style="background:none; border:0; padding:0; cursor:pointer;">
+                      Delete
+                    </button>
+                  </form>
+
+                </div>
+              </td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+
+  <% } %>
+</section>
+
+<section class="panel" id="add-student">
+  <h2>Add a new student</h2>
+
+  <form method="POST" action="/admin/students" class="inline-fields">
+
+    <input
+      name="id"
+      type="number"
+      placeholder="Student ID"
+      required>
+
+    <input
+      name="sname"
+      placeholder="Full name"
+      required>
+
+    <input
+      name="class"
+      placeholder="Class"
+      required>
+
+    <input
+      name="boy"
+      type="number"
+      placeholder="Boy"
+      required>
+
+    <button type="submit" class="button primary">
+      Add student
+    </button>
+
+  </form>
+</section>
+
+<%- include("../partials/footer") %>

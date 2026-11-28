@@ -1,0 +1,4 @@
+<%- include("../partials/header", { title }) %>
+<div class="form-shell narrow"><p class="eyebrow">WELCOME BACK</p><h1>Log in</h1><% if (error) { %><div class="error-box"><%= error %></div><% } %>
+<form method="POST" action="/login" class="stack-form"><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Password<input name="password" type="password" required autocomplete="current-password"></label><button class="button primary" type="submit">Log in</button></form><p class="form-foot">New here? <a href="/register">Create an account</a></p></div>
+<%- include("../partials/footer") %>

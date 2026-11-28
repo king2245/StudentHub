@@ -1,0 +1,74 @@
+<%- include("partials/header", { title }) %>
+
+<div class="page-heading">
+  <p class="eyebrow">ACADEMIC INSIGHTS</p>
+  <h1>Subject performance</h1>
+  <p>Average recorded mark for each subject, calculated from MongoDB records.</p>
+</div>
+
+<section class="panel chart-panel">
+  <% if (JSON.parse(labels).length) { %>
+    <canvas
+      id="performanceChart"
+      aria-label="Average marks by subject"
+      role="img">
+    </canvas>
+  <% } else { %>
+    <p class="empty">
+      There is no marks data to chart yet.
+      Add marks to see the graph.
+    </p>
+  <% } %>
+</section>
+
+<script>
+  const chartLabels = <%- labels %>;
+  const chartAverages = <%- averages %>;
+
+  const chartElement = document.getElementById("performanceChart");
+
+  if (chartLabels.length && chartElement) {
+    const highestMark = Math.max(...chartAverages);
+    const chartMax = highestMark > 0
+      ? Math.ceil(highestMark * 1.2)
+      : 10;
+
+    new Chart(chartElement, {
+      type: "bar",
+
+      data: {
+        labels: chartLabels,
+        datasets: [{
+          label: "Average mark",
+          data: chartAverages,
+          borderRadius: 8,
+          backgroundColor: "#6478d3"
+        }]
+      },
+
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+
+        scales: {
+          y: {
+            beginAtZero: true,
+            max: chartMax,
+            title: {
+              display: true,
+              text: "Average mark"
+            }
+          }
+        },
+
+        plugins: {
+          legend: {
+            display: true
+          }
+        }
+      }
+    });
+  }
+</script>
+
+<%- include("partials/footer") %>

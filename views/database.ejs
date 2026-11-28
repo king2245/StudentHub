@@ -1,0 +1,105 @@
+
+<%- include("partials/header", { title }) %>
+
+<div class="page-heading">
+  <p class="eyebrow">STUDENTHUB DATA</p>
+  <h1>Academic database</h1>
+  <p>Records from the Students, Subjects and Marks collections.</p>
+</div>
+
+<section class="panel">
+  <h2>Students <span class="count"><%= students.length %></span></h2>
+
+  <% if (!students.length) { %>
+    <p class="empty">No students found.</p>
+  <% } else { %>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Student ID</th>
+            <th>Name</th>
+            <th>Class</th>
+            <th>Boy</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% students.forEach(s => { %>
+            <tr>
+              <td><%= s.id %></td>
+              <td><%= s.sname %></td>
+              <td><%= s.class %></td>
+              <td><%= s.boy %></td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  <% } %>
+</section>
+
+<section class="panel">
+  <h2>Subjects <span class="count"><%= subjects.length %></span></h2>
+
+  <% if (!subjects.length) { %>
+    <p class="empty">No subjects found.</p>
+  <% } else { %>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Subject ID</th>
+            <th>Subject</th>
+            <th>Category</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% subjects.forEach(s => { %>
+            <tr>
+              <td><%= s.id %></td>
+              <td><%= s.sname %></td>
+              <td><%= s.category %></td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  <% } %>
+</section>
+
+<section class="panel">
+  <h2>Marks <span class="count"><%= marks.length %></span></h2>
+
+  <% if (!marks.length) { %>
+    <p class="empty">No marks found.</p>
+  <% } else { %>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Mark ID</th>
+            <th>Student ID</th>
+            <th>Subject ID</th>
+            <th>Date</th>
+            <th>Assessment</th>
+            <th>Mark</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% marks.forEach(m => { %>
+            <tr>
+              <td><%= m.id %></td>
+              <td><%= m.studentid %></td>
+              <td><%= m.subjectid %></td>
+              <td><%= new Date(m.mdate).toLocaleDateString() %></td>
+              <td><%= m.type %></td>
+              <td><strong><%= m.mark %></strong></td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  <% } %>
+</section>
+
+<%- include("partials/footer") %>

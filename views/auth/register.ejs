@@ -1,0 +1,4 @@
+<%- include("../partials/header", { title }) %>
+<div class="form-shell narrow"><p class="eyebrow">JOIN STUDENTHUB</p><h1>Create account</h1><% if (errors.length) { %><div class="error-box"><% errors.forEach(e => { %><p><%= e.msg %></p><% }) %></div><% } %>
+<form method="POST" action="/register" class="stack-form"><label>Full name<input name="name" required maxlength="100"></label><label>Email<input name="email" type="email" required></label><label>Password<input name="password" type="password" minlength="8" required autocomplete="new-password"><small>At least 8 characters.</small></label><button class="button primary" type="submit">Create account</button></form><p class="form-foot">Already registered? <a href="/login">Log in</a></p></div>
+<%- include("../partials/footer") %>

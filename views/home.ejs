@@ -1,0 +1,24 @@
+<%- include("partials/header", { title }) %>
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">ACADEMIC MANAGEMENT, MADE CLEAR</p>
+    <h1>Every student's progress, <span>in one place.</span></h1>
+    <p class="lead">StudentHub brings student records, subjects and academic performance together in a simple, responsive workspace.</p>
+    <div class="actions"><a class="button primary" href="/database">Explore database</a><a class="button secondary" href="/contact">Contact us</a></div>
+  </div>
+  <div class="hero-card">
+    <div class="card-top"><span class="dot"></span> Academic overview <span class="muted">LIVE VIEW</span></div>
+    <div class="metric"><strong>Student records</strong><span>Organised</span></div>
+    <div class="progress"><i style="width:78%"></i></div>
+    <div class="metric"><strong>Subject performance</strong><span>Visual insights</span></div>
+    <div class="progress purple"><i style="width:64%"></i></div>
+    <div class="mini-grid"><div><b>01</b><small>Students</small></div><div><b>02</b><small>Subjects</small></div><div><b>03</b><small>Results</small></div></div>
+  </div>
+</section>
+<section class="section-heading"><p class="eyebrow">WHAT YOU CAN DO</p><h2>A clearer view of academic life</h2></section>
+<div class="feature-grid">
+  <article class="feature"><div class="feature-icon">▦</div><h3>Academic database</h3><p>Browse student, subject and mark records stored in MongoDB.</p></article>
+  <article class="feature"><div class="feature-icon">⌁</div><h3>Performance insights</h3><p>Explore subject averages through a Chart.js visualisation.</p></article>
+  <article class="feature"><div class="feature-icon">✓</div><h3>Secure access</h3><p>Registered accounts and administrator-only management tools.</p></article>
+</div>
+<%- include("partials/footer") %>

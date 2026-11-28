@@ -1,0 +1,5 @@
+<%- include("partials/header", { title }) %>
+<div class="page-heading"><p class="eyebrow">REGISTERED USERS</p><h1>Contact messages</h1><p>Newest messages appear first.</p></div>
+<% if (!messages.length) { %><div class="panel empty">There are no messages yet.</div><% } %>
+<div class="message-list"><% messages.forEach(m => { %><article class="panel"><div class="message-meta"><strong><%= m.name %></strong><span><%= new Date(m.createdAt).toLocaleString() %></span></div><p><%= m.email %></p><p class="message-body"><%= m.message %></p></article><% }) %></div>
+<%- include("partials/footer") %>
